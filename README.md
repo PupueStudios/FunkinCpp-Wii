@@ -16,3 +16,9 @@ Limitations:
 Not all mods are supported or Works (Mod menu is on settings!).
 
 Shaders are not supported, same as videos.
+
+# CREDITS
+
+* cy (me!) - FunkinCpp, Cursor assets
+* FreddySP - Wii Port
+* Claudicus (Claude) - Optimizations for the Wii
